@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <!--Laboratorio 1-->
+
+    <!--Criar um botao 
+    Quando clicado, muda o texto do h1
+    Depois muda a cor tambem-->
+
+    
+    <h1 id="texto">Aula de DOM</h1>
+    <button onclick="mudarTexto()" id="botao">Click me!</button>
+
+
+    <hr>
+
+
+
+    <!--Laboratorio 2: Mudar Cor-->
+
+    <p id="mensagem">Estado: Online</p>
+    <button onclick="ficarOnline()">Entrar</button>
+
+
+    <!--Um botao: testandoeventos: -->
+
+    <hr>
+    <h3>Um botao para testar eventos</h3>
+    <button id="btn">Submeter</button>
+
+    <hr>
+
+    <div class="pai">
+
+        <div class="title">
+            <p >
+                <h2>Sistema de Contagem</h2>
+            </p>
+        </div>
+
+
+
+        <!--Laboratio 3: Sistema de Contador-->
+        <div class="area">
+            <h2 id="contador">0</h2>
+        </div>
+        <button class="inc"  onclick="incrementar()">Incrementar</button>
+        <button class="dec" onclick="decrementar()">Decrementar</button>
+
+    </div>
+
+
+
+
+    <!--Laboratorio 4: Simulador de Login-->
+
+
+    <hr>
+    <div class="login">
+       <h3>Faca login na App!</h3>
+
+       <input type="email"  id="email" placeholder="Digite seu email">
+
+       <input type="password" id="senha" placeholder="Digite sua senha">
+
+        <button onclick="fazerLogin()">Entrar</button>
+
+        <p id="mensagemLogin"></p>
+
+
+
+    </div>
+
+
+
+    <hr>
+
+    <!--<h3>Criando elmentos dinamicamente</h3>
+
+    <ul id="lista"></ul>
+    <button id="btnA">Adicionar Item</button>-->
+
+
+
+    <h3>Criando elmentos dinamicamente</h3>
+
+    <ul id="lista"></ul>
+    <button onclick="listar()">Adicionar Item</button>
+
+
+
+    <hr>
+    <!--Laboratorio 5: MINI TO D LIST-->
+    <hr>
+
+        <div class="todo">
+            <h3>MINI TO DO LIST</h3>
+    
+            <input type="text" id="tarefa" placeholder="Digite sua tarefa">
+
+
+           
+    
+            <button onclick="adicionarTarefa()">Adicionar      Tarefa</button>
+
+            <button onclick="removerTarefa()">Remover Tarefa</button>
+    
+            <ul id="listaTarefas"></ul>
+        </div>
+
+
+        <hr>
+        <!--Laboratorio 6: Sistema de Inscricao-->
+        <hr>
+
+    <div ><a href="inscricao.html"><button class="btnC">Aceda a Area de Inscricao(Mini Projecto Final)</button></a></div>
+
+
+        
+
+            
+
+
+
+    
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+    <script src="lab.js"></script>
+</body>
+</html>

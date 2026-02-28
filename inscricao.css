@@ -1,0 +1,72 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.inscricao{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(43, 42, 41);
+}
+
+.titulo{
+    color: rgb(97, 57, 206);
+    width: 300px;
+    text-align: center;
+    padding: 4px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(73, 73, 70);
+    padding: 40px;
+    border-radius: 10px;
+    gap: 15px;
+}
+
+
+.botao{
+    background-color: rgb(23, 33, 122);
+    width: 100px;
+    text-align: center;
+    padding: 4px;
+    margin-top: 10px;
+    cursor: pointer;
+    
+    border-radius: 20px;
+}
+
+.mensagem{
+   background-color: rgb(43, 42, 41);
+    width: 240px;
+    text-align: center;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+
+.exit{
+
+    background-color: rgb(122, 96, 23);
+    width: 100px;
+    text-align: center;
+    padding: 4px;
+    margin-top: 10px;
+    cursor: pointer;
+    
+    border-radius: 20px;
+
+}
+
+
+

@@ -25,8 +25,11 @@ document.getElementById("btn").addEventListener("click", function() {
 
 
 
+
 /* Sistema de Contador */
 /* ACHEI INTERESSANTE SEM USAR EVENTOS*/
+
+
 let count = 0;
 function incrementar() {
     count++;

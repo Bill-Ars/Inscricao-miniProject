@@ -18,13 +18,5 @@ function fazerInscricao() {
     }
 
 
-
-
-
-
-
-
-
-    let mensagem = document.getElementById("mensagemInscricao");
-
+    
 }

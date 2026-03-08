@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevX Lab 6 - ToDo Inteligente</title>
+<style>
+    .done { text-decoration: line-through; color: gray; }
+    div > p { display: inline-block; margin-right: 10px; }
+    div { margin-bottom: 5px; }
+    button { cursor: pointer; }
+    input { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<h2>DevX Lab 6 — ToDo Inteligente</h2>
+
+<input type="text" id="tarefaN" placeholder="Nova tarefaN">
+<button id="addBtn">Adicionar</button>
+<br>
+<input type="text" id="filtro" placeholder="Filtrar tarefas (Debounce 500ms)">
+
+<div id="lista"></div>
+
+<script src="lab6.js"></script>
+
+</body>
+</html>

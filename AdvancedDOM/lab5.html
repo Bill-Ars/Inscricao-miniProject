@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Query Selector</title>
+</head>
+<body>
+
+
+    <!--Aqui quero dominar sobre Query selector
+    
+    document.querySelector();
+    document.querySelectorAll();--->
+
+
+
+    <!--document.querySelector() e document.querySelectorAll() são métodos do DOM em JavaScript usados para selecionar elementos do HTML. Eles funcionam usando seletores CSS (os mesmos usados no CSS).-->
+
+
+
+    <!--Lab 1 - Explorador de DOM-->
+
+
+<!--Objetivos:
+Selecionar todos os cards 
+Mostrar no console quantos
+existem 
+Alterar o texto do primeiro card-->
+
+
+
+
+    <div class="container">
+
+
+        <div class="card">
+
+            <p>Produto 1</p>
+
+            <button>Remover</button>
+        </div>
+    </div>
+
+
+
+    <!--DevX Lab 2 — Remoção
+Contextual
+Objetivo: 
+Quando clicar em “Remover”, 
+remover apenas aquele card. 
+Sem usar ID
+-->
+
+
+<div class="container">
+
+    <div class="card">
+        <p>Produto 1</p>
+        <button>Remover</button>
+    </div>
+
+    <div class="card">
+        <p>Produto 2</p>
+        <button>Remover</button>
+    </div>
+
+</div>
+
+
+
+<!--DevX Lab 3 — Formulário
+Controlado
+Criar formulário que: 
+Não recarrega (preventDefault) 
+Mostra mensagem dinâmica 
+Limpa input
+-->
+
+<!--Objectivos:   event.parentDefault(); input.value-->
+
+
+<form id="formulario">
+
+    <input type="text" id="nome" placeholder="Digite seu nome">
+
+    <button type="submit">Enviar</button>
+
+</form>
+
+<p id="mensagem"></p>
+
+
+
+
+
+<!--DevX Lab 4 — ToDo com Estado
+Criar:
+Array de tarefas 
+Função render() 
+Atualizar lista sempre que adicionar
+-->
+
+<input type="text" id="inputTask">
+<button id="btnAdd">Adicionar</button>
+
+<ul id="listar"></ul>
+
+
+
+
+
+<!--DevX Lab 5 — ToDo Profissional
+Implementar:
+Marcar como concluída 
+Remover 
+Tudo via um único listener
+-->
+
+<!--
+DevX Lab 5 — ToDo Profissional
+Implementar:
+Marcar como concluída 
+Remover 
+Tudo via um único listener
+-->
+<hr>
+
+<input type="text" id="tarefaN" placeholder="Nova tarefaN">
+<button id="addBtn">Adicionar</button>
+
+<div id="lista"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="AdvancedDOM/lab5.js"></script>
+
+
+
+
+
+
+
+    
+
+
+
+    
+
+
+</body>
+
+
+</html>
